@@ -1,2 +1,0 @@
- - [**Introduction**](https://github.com/Gamerbot1000/SQTerm/wiki/Introduction)
-- [**Installation**](https://github.com/Gamerbot1000/SQTerm/wiki/Installation)
