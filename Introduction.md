@@ -30,7 +30,7 @@ Whether you need to do quick edits, handle large data sets, or just prefer a ter
 
 ---
 
-## Why SQTerm?
+## Why should you use SQTerm?
 
 - Lightning-fast table browsing, even on huge databases
 - Clean, minimal design focused on real tasks
