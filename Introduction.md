@@ -22,14 +22,6 @@ Whether you need to do quick edits, handle large data sets, or just prefer a ter
 
 ---
 
-## System Requirements
-
-- Windows 10 / 11 
-  *(Other Windows versions may work but are not officially supported)*
-- No Python installation needed for `.exe` version
-
----
-
 ## Why should you use SQTerm?
 
 - Lightning-fast table browsing, even on huge databases
