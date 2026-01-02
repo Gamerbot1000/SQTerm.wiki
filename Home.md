@@ -1,4 +1,5 @@
 # Welcome to the SQTerm wiki!
+## WARNING: This wiki is not up-to-date with the newest releases of SQTerm and is currently going through updating
 
 ## Table of contents:
 
